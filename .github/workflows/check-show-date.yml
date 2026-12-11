@@ -2,7 +2,7 @@ name: Check BookMyShow date
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "3-59/10 * * * *"
   workflow_dispatch:
 
 jobs:
